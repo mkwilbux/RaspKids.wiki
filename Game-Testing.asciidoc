@@ -1,0 +1,5 @@
+Currently, we have several children and adults testing the games. 
+The results will be posted here.
+
+1. Priority - Ktouch = no documentation for the project on GitHub.
+Need simple doc
